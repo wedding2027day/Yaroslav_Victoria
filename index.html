@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Мой сайт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- БЛОК 1: стартовый экран -->
+
+<section class="start-screen" id="startScreen">
+  <img class="start-screen-img" src="img/1.png" alt="">
+
+  <button class="start-screen-btn" id="openSiteBtn" type="button">
+    <img src="img/2.png" alt="">
+  </button>
+</section>
+
+<audio id="bgMusic" loop>
+  <source src="butyrka-a-dlja-vas-ja-nikto_3v2yPhNm.mp3" type="audio/mpeg">
+</audio>
+
+<div class="site-content" id="siteContent">
+
+<!-- БЛОК 2 -->
+
+<section class="block2">
+
+  <img class="block2-top" src="img/3.png" alt="">
+
+  <div class="block2-bottom-wrap">
+    <img class="block2-img" src="img/4.png" alt="">
+
+    <div class="block2-text">
+      <span class="line line1">Вдовенко</span>
+      <span class="line line2">Ярослав</span>
+      <span class="line line3">Григорьевич</span>
+    </div>
+  </div>
+
+</section>
+
+  <!-- БЛОК 3 -->
+
+<section class="block3">
+
+  <div class="block3-top-wrap">
+    <img class="block3-img" src="img/5.png" alt="">
+
+    <div class="block3-text">
+      <span class="line line1">Чернявская</span>
+      <span class="line line2">Виктория</span>
+      <span class="line line3">Олеговна</span>
+    </div>
+  </div>
+
+  <img class="block3-bottom" src="img/6.png" alt="">
+
+</section>
+
+<!-- БЛОК 4 -->
+
+<section class="block4">
+
+  <div class="block4-top-wrap">
+    <img class="block4-img" src="img/7.png" alt="">
+
+    <div class="block4-text">
+      <span class="block4-line block4-line1">23</span>
+      <span class="block4-line block4-line2">января</span>
+    </div>
+  </div>
+
+  <img class="block4-bottom" src="img/8.png" alt="">
+
+</section>
+
+<!-- БЛОК 5 -->
+
+<section class="block5">
+
+  <div class="block5-wrap">
+    <img class="block5-img" src="img/9.png" alt="">
+
+    <div class="block5-text">
+      <span class="block5-line">Ресторан “Велюр”</span>
+      <!-- <span class="block5-line2">улица Куйбышева, 5а, с. Нижнекаянча, Алтайский крайг</span> -->
+    </div>
+  </div>
+
+</section>
+
+<!-- БЛОК 6 -->
+
+<section class="block6">
+
+  <img class="block6-img" src="img/10.png" alt="">
+
+  <img class="block6-bottom" src="img/11.png" alt="">
+
+</section>
+
+<!-- БЛОК 7 -->
+
+<section class="block7">
+
+  <img class="block7-img" src="img/12.png" alt="">
+
+  <img class="block7-bottom" src="img/13.png" alt="">
+
+</section>
+
+<!-- БЛОК 8 -->
+
+<section class="block8">
+
+  <img class="block8-img" src="img/14.png" alt="">
+
+  <div class="block8-row">
+    <img class="block8-left" src="img/15.png" alt="">
+    <img class="block8-right" src="img/16.png" alt="">
+  </div>
+
+  <img class="block8-bottom" src="img/17.png" alt="">
+
+</section>
+
+<!-- БЛОК 9 -->
+
+<section class="block9">
+  <img class="block9-img" src="img/18.png" alt="">
+  <!-- <img class="block9-img2" src="img/19.png" alt=""> -->
+</section>
+
+<!-- БЛОК 10 -->
+
+<section class="block10">
+
+  <div class="block10-top-wrap">
+    <img class="block10-img" src="img/20.png" alt="">
+
+    <div class="block10-text">
+      <span class="block10-line block10-line1">15</span>
+      <span class="block10-line block10-line2">января</span>
+    </div>
+  </div>
+
+ <form id="block10Form" class="block10-form"
+      action="https://api.web3forms.com/submit"
+      method="POST">
+
+  <input type="hidden" name="access_key"
+         value="765529b4-2dd1-4210-a479-865e64bb3c55">
+
+  <input
+    class="block10-input"
+    type="text"
+    name="name"
+    placeholder="Введите ваше имя"
+    required
+  >
+
+  <div class="block10-check-wrap">
+    <label class="block10-check-row">
+      <input
+        class="block10-checkbox"
+        type="checkbox"
+        name="presence"
+        id="presenceCheckbox"
+        value="Да, буду присутствовать"
+        
+      >
+      <img class="block10-check-img"
+           src="img/21.png" alt="Подтверждаю присутствие">
+    </label>
+  </div>
+
+  <!-- Дополнительные вопросы -->
+<div id="additionalQuestions" class="block10-extra" hidden>
+
+  <!-- Количество гостей -->
+  <div class="block10-question">
+
+    <p class="block10-question-title">
+      В каком составе вы планируете присутствовать?
+    </p>
+
+    <label class="block10-option">
+      <input type="radio" name="guest_count" value="Буду один / одна">
+      <span>Буду один / одна</span>
+    </label>
+
+    <label class="block10-option">
+      <input type="radio" name="guest_count" value="Будем вдвоём">
+      <span>Будем вдвоём</span>
+    </label>
+
+    <label class="block10-option">
+      <input type="radio" name="guest_count" value="Будем втроём">
+      <span>Будем втроём</span>
+    </label>
+
+  </div>
+
+  <!-- Имена сопровождающих -->
+  <div id="guestNamesBlock" class="block10-question" hidden>
+
+    <p class="block10-question-title">
+      Имена сопровождающих гостей
+    </p>
+
+    <input
+      class="block10-guest-input"
+      type="text"
+      name="guest_names"
+      id="guestNames"
+      placeholder="Введите имена гостей"
+    >
+
+  </div>
+
+  <!-- Предпочтения в напитках -->
+  <div class="block10-question">
+
+    <p class="block10-question-title">
+      Какие напитки вы предпочитаете?
+    </p>
+
+    <p class="block10-question-hint">
+      Можно выбрать несколько вариантов
+    </p>
+
+    <label class="block10-option">
+      <input type="checkbox" class="drink-option" value="Водка">
+      <span>Водка</span>
+    </label>
+
+    <label class="block10-option">
+      <input type="checkbox" class="drink-option" value="Шампанское">
+      <span>Шампанское</span>
+    </label>
+
+    <label class="block10-option">
+      <input type="checkbox" class="drink-option" value="Коньяк">
+      <span>Коньяк</span>
+    </label>
+
+    <label class="block10-option">
+      <input type="checkbox" class="drink-option" value="Вино">
+      <span>Вино</span>
+    </label>
+
+    <label class="block10-option">
+      <input type="checkbox" class="drink-option" value="Джин">
+      <span>Джин</span>
+    </label>
+
+    <label class="block10-option">
+      <input type="checkbox" class="drink-option" value="Безалкогольные напитки">
+      <span>Безалкогольные напитки</span>
+    </label>
+
+    <input type="hidden" name="drinks" id="selectedDrinks">
+
+  </div>
+
+</div>
+
+<input type="hidden" name="attendance" id="attendance">
+
+  <button class="block10-submit" type="submit">
+    <img class="block10-submit-img" src="img/22.png" alt="Отправить">
+  </button>
+
+</form>
+
+</section>
+
+<!-- БЛОК 11_1 -->
+
+<!-- <section class="block11_1">
+
+  <img class="block11_1-img" src="img/24.png" alt="">
+
+  
+
+  <div class="countdown">
+    <div class="countdown-item">
+      <span id="days">000</span>
+      <small>дней</small>
+    </div>
+
+    <div class="countdown-item">
+      <span id="hours">00</span>
+      <small>часов</small>
+    </div>
+
+    <div class="countdown-item">
+      <span id="minutes">00</span>
+      <small>минут</small>
+    </div>
+
+    <div class="countdown-item">
+      <span id="seconds">00</span>
+      <small>секунд</small>
+    </div>
+  </div>
+
+</section> -->
+
+
+
+<!-- БЛОК 11 -->
+
+<section class="block11">
+
+  <img class="block11-img" src="img/23.png" alt="">
+
+  <div class="block11-stage">
+    <img class="block11-photo23" src="img/24.png" alt="">
+    <img class="block11-photo24" src="img/25.png" alt="">
+  </div>
+
+  <img class="block11-photo25" src="img/26.png" alt="">
+
+</section>
+
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
